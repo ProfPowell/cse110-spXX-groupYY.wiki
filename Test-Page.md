@@ -4,7 +4,7 @@
 
 Can we use <b>HTML</b> or must we use **Markdown** only?
 
-```mermaidjs
+```mermaid
 journey
     title My working day
     section Go to work
